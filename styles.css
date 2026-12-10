@@ -1356,10 +1356,10 @@ button,
     left: 0;
     right: 0;
     bottom: 0;
-    height: 155px;
+    height: 118px;
     background: linear-gradient(
       to top,
-      rgba(207, 199, 190, 0.98) 55%,
+      rgba(207, 199, 190, 0.98) 58%,
       rgba(207, 199, 190, 0) 100%
     );
     z-index: 2;
@@ -1392,9 +1392,9 @@ button,
     z-index: 3;
     flex-direction: column;
     align-items: flex-start;
-    margin-top: 265px;
-    padding: 0 0 14px;
-    gap: 8px;
+    margin-top: 278px;
+    padding: 0 0 12px;
+    gap: 6px;
     background: none;
   }
 
