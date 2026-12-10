@@ -1346,17 +1346,34 @@ button,
     font-size: clamp(58px, 17vw, 82px);
   }
 
+  .hero-stage {
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+  }
+
   .hero-title-wrap {
-    min-height: 140px;
+    min-height: 110px;
+    order: 1;
+  }
+
+  .hero-bottom {
+    order: 2;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 10px;
+    padding-bottom: 12px;
+    gap: 10px;
   }
 
   .hero-cutout {
+    order: 3;
     position: static;
     transform: none;
     display: block;
-    margin: 8px auto 0;
-    height: 290px;
-    width: 265px;
+    margin: 4px auto 0;
+    height: 280px;
+    width: 255px;
   }
 
   .work-card {
@@ -1366,12 +1383,6 @@ button,
   .brand-bar {
     flex-wrap: wrap;
     justify-content: center;
-  }
-
-  .hero-bottom {
-    flex-direction: column;
-    align-items: flex-start;
-    margin-top: 16px;
   }
 }
 
