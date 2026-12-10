@@ -1057,10 +1057,6 @@ button,
   border: 2px solid var(--ink);
   border-radius: 16px;
   padding: clamp(24px, 4vw, 44px);
-  display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
-  gap: 36px;
-  align-items: center;
 }
 
 .contact-eyebrow {
