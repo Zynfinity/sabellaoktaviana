@@ -1,0 +1,4 @@
+jade-portfolio.figcraft
+*.figcraft
+.DS_Store
+Thumbs.db
