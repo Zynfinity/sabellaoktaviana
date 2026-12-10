@@ -1339,6 +1339,21 @@ button,
     padding: 0 10px;
   }
 
+  .who-grid {
+    gap: 28px;
+  }
+
+  .who-photo-wrap {
+    max-width: 280px;
+    margin: 0 auto;
+    border-radius: 12px;
+  }
+
+  .who-photo {
+    aspect-ratio: 1 / 1.05;
+    border-radius: 12px;
+  }
+
   .contact-grid {
     grid-template-columns: 1fr;
   }
