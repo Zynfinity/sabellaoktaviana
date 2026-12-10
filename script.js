@@ -28,6 +28,16 @@ if (navToggle && primaryNav) {
       navToggle.focus();
     }
   });
+
+  document.addEventListener("click", (e) => {
+    if (
+      primaryNav.classList.contains("is-open") &&
+      !primaryNav.contains(e.target) &&
+      !navToggle.contains(e.target)
+    ) {
+      closeNav();
+    }
+  });
 }
 
 // Unified MSIB 7 certificate carousel in SERTIFIKASI & PENDIDIKAN
