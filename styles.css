@@ -1345,6 +1345,14 @@ button,
     display: none;
   }
 
+  .niche-right {
+    order: 1;
+  }
+
+  .niche-pills {
+    order: 2;
+  }
+
   .contact-grid {
     grid-template-columns: 1fr;
   }
