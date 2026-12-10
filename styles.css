@@ -62,6 +62,9 @@ button,
    ======================== */
 .hero-section {
   background: radial-gradient(circle at 50% 42%, #e3dcd5 0%, #c8bfb6 68%, #b9afa5 100%);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
   padding-bottom: 0;
   overflow: hidden;
 }
@@ -134,7 +137,11 @@ button,
 
 .hero-stage {
   position: relative;
-  padding-top: 36px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 24px;
 }
 
 .hero-top-right {
@@ -1381,7 +1388,10 @@ button,
   }
 
   .hero-stage {
-    display: block;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     position: relative;
     padding-top: 16px;
   }
@@ -1395,8 +1405,8 @@ button,
     bottom: 0;
     left: 50%;
     transform: translateX(-50%);
-    height: 390px;
-    width: 340px;
+    height: clamp(390px, 58svh, 520px);
+    width: clamp(325px, 86vw, 390px);
     margin: 0;
     z-index: 2;
   }
@@ -1406,9 +1416,9 @@ button,
     z-index: 3;
     flex-direction: column;
     align-items: flex-start;
-    margin-top: 306px;
-    padding: 0 0 8px;
-    gap: 2px;
+    margin-top: 0;
+    padding: 0 0 12px;
+    gap: 4px;
     background: none;
   }
 
