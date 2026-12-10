@@ -316,6 +316,7 @@ button,
 
 .who-photo {
   width: 100%;
+  height: auto;
   aspect-ratio: 1 / 0.95;
   object-fit: cover;
   object-position: top center;
