@@ -169,9 +169,9 @@ button,
 .hero-portfolio {
   margin: 0;
   font-family: "Bebas Neue", sans-serif;
-  font-size: clamp(92px, 21vw, 240px);
+  font-size: clamp(92px, 23vw, 300px);
   line-height: 0.86;
-  letter-spacing: 3px;
+  letter-spacing: 2px;
   color: var(--dark);
   text-align: center;
   user-select: none;
@@ -195,8 +195,8 @@ button,
   bottom: 0;
   left: 48%;
   transform: translateX(-50%);
-  height: clamp(320px, 42vw, 465px);
-  width: clamp(280px, 37vw, 410px);
+  height: clamp(380px, 48vw, 560px);
+  width: clamp(330px, 42vw, 490px);
   object-fit: cover;
   object-position: top center;
   z-index: 2;
@@ -1364,7 +1364,7 @@ button,
     grid-template-columns: 1fr;
   }
   .hero-portfolio {
-    font-size: clamp(58px, 17vw, 82px);
+    font-size: clamp(72px, 22.5vw, 94px);
   }
 
   .hero-section {
@@ -1404,8 +1404,8 @@ button,
     bottom: 0;
     left: 50%;
     transform: translateX(-50%);
-    height: 390px;
-    width: 340px;
+    height: 415px;
+    width: 355px;
     margin: 0;
     z-index: 2;
   }
