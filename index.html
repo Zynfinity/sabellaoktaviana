@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=34" />
+  <link rel="stylesheet" href="styles.css?v=35" />
 </head>
 <body>
   <!-- NAVIGASI & HERO -->
@@ -227,21 +227,21 @@
           <h2 class="display-heading dark">SERTIFIKASI &amp; PENDIDIKAN</h2>
           <div class="certificate-card" id="cert-panel">
             <img
-              src="assets/images/cert-msib.jpg"
-              alt="Sertifikat Kepesertaan MSIB Angkatan 7 (Kampus Merdeka)"
+              src="assets/images/ACA1B42E56C16A4FFB335B8F6CA950BC-serkom_page-0003.jpg"
+              alt="Sertifikat Kompetensi BNSP Junior Programmer"
               class="cert-image"
               id="active-cert-img"
               width="380"
-              height="247"
+              height="285"
               loading="lazy"
               decoding="async"
             />
           </div>
 
-          <div class="cert-switcher" aria-label="Navigasi Dokumen MSIB 7">
-            <button type="button" class="cert-nav-btn" id="cert-prev" aria-label="Dokumen MSIB 7 sebelumnya">&lsaquo;</button>
-            <span class="cert-group-label" id="cert-counter">MSIB 7 (1 / 3)</span>
-            <button type="button" class="cert-nav-btn" id="cert-next" aria-label="Dokumen MSIB 7 berikutnya">&rsaquo;</button>
+          <div class="cert-switcher" aria-label="Navigasi Dokumen Sertifikat">
+            <button type="button" class="cert-nav-btn" id="cert-prev" aria-label="Dokumen sertifikat sebelumnya">&lsaquo;</button>
+            <span class="cert-group-label" id="cert-counter">BNSP Programmer (1 / 7)</span>
+            <button type="button" class="cert-nav-btn" id="cert-next" aria-label="Dokumen sertifikat berikutnya">&rsaquo;</button>
           </div>
 
           <div class="tool-icons" aria-label="Teknologi Utama">
@@ -256,10 +256,16 @@
 
         <div class="qual-pills">
           <div class="qual-group-label">SERTIFIKASI KOMPETENSI</div>
-          <div class="cert-pill">Junior Programmer<br />BNSP | 2026 &bull; No. Reg. ICT.I403.00073.2026</div>
-          <div class="cert-pill">Junior Network Administrator<br />BNSP | 2026 &bull; No. Reg. ICT.I403.00062.2026</div>
+          <button type="button" class="cert-pill cert-pill-btn active" data-doc-index="0">
+            Junior Programmer<br />BNSP | 2026 &bull; No. Reg. ICT.I403.00073.2026
+          </button>
+          <button type="button" class="cert-pill cert-pill-btn" data-doc-index="2">
+            Junior Network Administrator<br />BNSP | 2026 &bull; No. Reg. ICT.I403.00062.2026
+          </button>
           <div class="qual-group-label edu-label">PROGRAM PENGEMBANGAN KOMPETENSI</div>
-          <div class="cert-pill">MSIB Angkatan 7: AI 4 Jobs<br />PT Orbit Ventura Indonesia | 900 Jam</div>
+          <button type="button" class="cert-pill cert-pill-btn" data-doc-index="4">
+            MSIB Angkatan 7: AI 4 Jobs<br />PT Orbit Ventura Indonesia | 900 Jam
+          </button>
           <div class="qual-group-label edu-label">PENDIDIKAN</div>
           <div class="cert-pill edu-pill">STMIK DCI Tasikmalaya<br />S1 Teknik Informatika | Fresh Graduate</div>
           <div class="cert-pill edu-pill">SMK Muhammadiyah Kota Tasikmalaya<br />Bisnis Daring dan Pemasaran | 2019-2022</div>
@@ -453,6 +459,6 @@
     </figure>
   </div>
 
-  <script src="script.js?v=9" defer></script>
+  <script src="script.js?v=10" defer></script>
 </body>
 </html>

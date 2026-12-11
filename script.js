@@ -40,24 +40,55 @@ if (navToggle && primaryNav) {
   });
 }
 
-// Unified MSIB 7 certificate carousel in SERTIFIKASI & PENDIDIKAN
+// Certificate & document carousel in SERTIFIKASI & PENDIDIKAN (BNSP + MSIB 7)
 const certImg = document.getElementById("active-cert-img");
 const certCounter = document.getElementById("cert-counter");
 const prevBtn = document.getElementById("cert-prev");
 const nextBtn = document.getElementById("cert-next");
+const certJumpBtns = document.querySelectorAll(".cert-pill-btn[data-doc-index]");
 
-const msibDocs = [
+const certDocs = [
+  {
+    src: "assets/images/ACA1B42E56C16A4FFB335B8F6CA950BC-serkom_page-0003.jpg",
+    alt: "Sertifikat Kompetensi BNSP Junior Programmer",
+    label: "BNSP Programmer",
+    groupIndex: 0,
+  },
+  {
+    src: "assets/images/ACA1B42E56C16A4FFB335B8F6CA950BC-serkom_page-0004.jpg",
+    alt: "Daftar Unit Kompetensi BNSP Junior Programmer",
+    label: "Unit Programmer",
+    groupIndex: 0,
+  },
+  {
+    src: "assets/images/ACA1B42E56C16A4FFB335B8F6CA950BC-serkom_page-0001.jpg",
+    alt: "Sertifikat Kompetensi BNSP Junior Network Administrator",
+    label: "BNSP Network",
+    groupIndex: 2,
+  },
+  {
+    src: "assets/images/ACA1B42E56C16A4FFB335B8F6CA950BC-serkom_page-0002.jpg",
+    alt: "Daftar Unit Kompetensi BNSP Junior Network Administrator",
+    label: "Unit Network",
+    groupIndex: 2,
+  },
   {
     src: "assets/images/cert-msib.jpg",
     alt: "Sertifikat Kepesertaan MSIB Angkatan 7 (Kampus Merdeka)",
+    label: "MSIB 7",
+    groupIndex: 4,
   },
   {
     src: "assets/images/cert-orbit.jpg",
     alt: "Sertifikat Program AI 4 Jobs di PT Orbit Ventura Indonesia (MSIB 7)",
+    label: "MSIB 7: AI 4 Jobs",
+    groupIndex: 4,
   },
   {
     src: "assets/images/cert-dhs.jpg",
     alt: "Daftar Hasil Studi (DHS) Program AI 4 Jobs (IP 4,00)",
+    label: "MSIB 7: DHS",
+    groupIndex: 4,
   },
 ];
 
@@ -65,23 +96,38 @@ let certIndex = 0;
 
 function renderCert() {
   if (!certImg || !certCounter) return;
-  const item = msibDocs[certIndex];
+  const item = certDocs[certIndex];
   certImg.src = item.src;
   certImg.alt = item.alt;
-  certCounter.textContent = `MSIB 7 (${certIndex + 1} / ${msibDocs.length})`;
+  certCounter.textContent = `${item.label} (${certIndex + 1} / ${certDocs.length})`;
+
+  certJumpBtns.forEach((btn) => {
+    const targetIdx = Number(btn.dataset.docIndex);
+    btn.classList.toggle("active", targetIdx === item.groupIndex);
+  });
 }
 
 if (prevBtn && nextBtn) {
   prevBtn.addEventListener("click", () => {
-    certIndex = (certIndex - 1 + msibDocs.length) % msibDocs.length;
+    certIndex = (certIndex - 1 + certDocs.length) % certDocs.length;
     renderCert();
   });
 
   nextBtn.addEventListener("click", () => {
-    certIndex = (certIndex + 1) % msibDocs.length;
+    certIndex = (certIndex + 1) % certDocs.length;
     renderCert();
   });
 }
+
+certJumpBtns.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const idx = Number(btn.dataset.docIndex);
+    if (!Number.isNaN(idx) && certDocs[idx]) {
+      certIndex = idx;
+      renderCert();
+    }
+  });
+});
 
 // Accessible image lightbox popup (click, Enter/Space, Escape, backdrop)
 const lightbox = document.getElementById("image-lightbox");
