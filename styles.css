@@ -406,8 +406,8 @@ button,
 
 /* Tools & Keahlian Grid */
 .tools-block {
-  margin-top: 52px;
-  padding-top: 40px;
+  margin-top: 38px;
+  padding-top: 30px;
   border-top: 1.5px solid #9e948a;
 }
 
@@ -417,7 +417,7 @@ button,
   align-items: flex-end;
   gap: 16px;
   flex-wrap: wrap;
-  margin-bottom: 28px;
+  margin-bottom: 18px;
 }
 
 .tools-eyebrow {
@@ -443,12 +443,12 @@ button,
 .tools-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 28px 36px;
+  gap: 16px 24px;
 }
 
 .tool-cat {
-  margin: 0 0 12px;
-  font-size: 16px;
+  margin: 0 0 8px;
+  font-size: 15.5px;
   font-weight: 700;
   color: var(--ink);
   display: flex;
@@ -465,15 +465,15 @@ button,
 .tool-chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 6px;
 }
 
 .tool-chip {
   background: var(--cream);
   border: 1.5px solid var(--ink);
   border-radius: 999px;
-  padding: 7px 14px;
-  font-size: 12.5px;
+  padding: 5px 12px;
+  font-size: 12px;
   font-weight: 600;
   color: var(--ink);
 }
