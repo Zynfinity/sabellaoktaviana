@@ -61,7 +61,13 @@ button,
    NAVIGATION & HERO
    ======================== */
 .hero-section {
-  background: radial-gradient(circle at 50% 42%, #e3dcd5 0%, #c8bfb6 68%, #b9afa5 100%);
+  background: radial-gradient(
+      circle at 49% 58%,
+      rgba(255, 255, 255, 0.72) 0%,
+      rgba(255, 255, 255, 0.28) 32%,
+      rgba(255, 255, 255, 0) 60%
+    ),
+    radial-gradient(circle at 50% 42%, #e3dcd5 0%, #c8bfb6 68%, #b9afa5 100%);
   min-height: 100svh;
   display: flex;
   flex-direction: column;
@@ -1064,6 +1070,10 @@ button,
   border: 2px solid var(--ink);
   border-radius: 16px;
   padding: clamp(24px, 4vw, 44px);
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 36px;
+  align-items: center;
 }
 
 .contact-eyebrow {
@@ -1348,7 +1358,8 @@ button,
   }
 
   .who-right,
-  .niche-center {
+  .niche-center,
+  .contact-right {
     display: none;
   }
 
