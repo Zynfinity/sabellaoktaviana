@@ -1369,6 +1369,8 @@ button,
 
   .hero-section {
     position: relative;
+    min-height: auto;
+    display: block;
   }
 
   .hero-section::after {
@@ -1388,10 +1390,7 @@ button,
   }
 
   .hero-stage {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+    display: block;
     position: relative;
     padding-top: 16px;
   }
@@ -1405,8 +1404,8 @@ button,
     bottom: 0;
     left: 50%;
     transform: translateX(-50%);
-    height: clamp(390px, 58svh, 520px);
-    width: clamp(325px, 86vw, 390px);
+    height: 390px;
+    width: 340px;
     margin: 0;
     z-index: 2;
   }
@@ -1416,9 +1415,9 @@ button,
     z-index: 3;
     flex-direction: column;
     align-items: flex-start;
-    margin-top: 0;
-    padding: 0 0 12px;
-    gap: 4px;
+    margin-top: 306px;
+    padding: 0 0 8px;
+    gap: 2px;
     background: none;
   }
 
