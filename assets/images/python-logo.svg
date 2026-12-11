@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" role="img" aria-label="Logo Python">
+  <rect width="640" height="440" fill="#f5f2ee" />
+  <g transform="translate(205, 85) scale(2.05)">
+    <defs>
+      <linearGradient id="pyBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#387EB8" />
+        <stop offset="100%" stop-color="#366994" />
+      </linearGradient>
+      <linearGradient id="pyYellow" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#FFE052" />
+        <stop offset="100%" stop-color="#FFC331" />
+      </linearGradient>
+    </defs>
+    <path
+      fill="url(#pyBlue)"
+      d="M54.9 0C26.7 0 28.4 12.2 28.4 12.2l.1 12.6h27v3.8H17.8S0 26.6 0 54.8s15.6 27.1 15.6 27.1h9.3V68.7s-.5-15.6 15.3-15.6h26.4s14.9.2 14.9-14.4V14.8S83.7 0 54.9 0ZM40.2 8.6c2.7 0 4.8 2.2 4.8 4.8s-2.2 4.8-4.8 4.8-4.8-2.2-4.8-4.8 2.1-4.8 4.8-4.8Z"
+    />
+    <path
+      fill="url(#pyYellow)"
+      d="M55.8 110.2c28.2 0 26.5-12.2 26.5-12.2l-.1-12.6h-27v-3.8h37.7s17.8 2 17.8-26.2-15.6-27.1-15.6-27.1h-9.3v13.2s.5 15.6-15.3 15.6H44.1s-14.9-.2-14.9 14.4v23.9s-2.3 14.8 26.6 14.8Zm14.7-8.6c-2.7 0-4.8-2.2-4.8-4.8s2.2-4.8 4.8-4.8 4.8 2.2 4.8 4.8-2.1 4.8-4.8 4.8Z"
+    />
+  </g>
+  <text x="320" y="376" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="4" fill="#231f1d">PYTHON</text>
+</svg>
