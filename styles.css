@@ -1392,11 +1392,17 @@ button,
   .hero-stage {
     display: block;
     position: relative;
-    padding-top: 16px;
+    padding-top: 34px;
   }
 
   .hero-title-wrap {
-    min-height: 100px;
+    min-height: 84px;
+  }
+
+  .hero-script {
+    top: -36px;
+    left: 2%;
+    font-size: clamp(46px, 12vw, 56px);
   }
 
   .hero-cutout {
